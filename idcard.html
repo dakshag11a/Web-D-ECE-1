@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student ID Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #edf1f7;
+            padding: 30px 15px;
+        }
+
+        .id-card {
+            width: 340px;
+            margin: auto;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px #b9c1ce;
+            border: 1px solid #ddd;
+        }
+
+        .card-header {
+            background: #17365d;
+            color: white;
+            text-align: center;
+            padding: 22px 12px;
+        }
+
+        .card-header h2 {
+            font-size: 19px;
+            margin-bottom: 7px;
+        }
+
+        .card-header p {
+            font-size: 12px;
+            color: #dce7f5;
+        }
+
+        .card-title {
+            background: #f0b84b;
+            color: #17365d;
+            text-align: center;
+            padding: 9px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .photo {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .photo img {
+            width: 115px;
+            height: 135px;
+            object-fit: cover;
+            border: 4px solid #17365d;
+            border-radius: 8px;
+            display: block;
+            margin: auto;
+        }
+
+        /* Choose File Button */
+        .photo input {
+            width: 230px;
+            margin-top: 12px;
+            font-size: 12px;
+            padding: 7px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background: #f5f6fa;
+        }
+
+        .details {
+            padding: 5px 25px 22px;
+        }
+
+        .details h3 {
+            text-align: center;
+            color: #17365d;
+            margin-bottom: 17px;
+        }
+
+        .info {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 9px 0;
+            border-bottom: 1px solid #e5e5e5;
+            font-size: 13px;
+        }
+
+        .info span:first-child {
+            color: #666;
+        }
+
+        .info span:last-child {
+            font-weight: bold;
+            color: #17365d;
+            text-align: right;
+        }
+
+        .card-footer {
+            background: #17365d;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 11px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="id-card">
+
+        <div class="card-header">
+            <h2>ABES Engineering College</h2>
+            <p>Ghaziabad, Uttar Pradesh</p>
+        </div>
+
+        <div class="card-title">
+            STUDENT IDENTITY CARD
+        </div>
+
+        <div class="photo">
+            <img src="daksh-photo.png" alt="Student Photo">
+
+            <br>
+            <input type="file" accept="image/*">
+        </div>
+
+        <div class="details">
+
+            <h3>Daksh Agarwal</h3>
+
+            <div class="info">
+                <span>Course</span>
+                <span>B.Tech</span>
+            </div>
+
+            <div class="info">
+                <span>Branch</span>
+                <span>ECE</span>
+            </div>
+
+            <div class="info">
+                <span>Section</span>
+                <span>ECE-1</span>
+            </div>
+
+            <div class="info">
+                <span>Batch</span>
+                <span>2026-2030</span>
+            </div>
+
+            <div class="info">
+                <span>Roll No.</span>
+                <span>2026B03110270</span>
+            </div>
+
+            <div class="info">
+                <span>Serial No.</span>
+                <span>66</span>
+            </div>
+
+        </div>
+
+        <div class="card-footer">
+            ABES Engineering College | STUDENT CARD DEMO
+        </div>
+
+    </div>
+
+</body>
+</html>
